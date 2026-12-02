@@ -31,7 +31,7 @@ flutter test
 ```
 
 ## Honest status
-The code has not been run on a device and the tests have not been run yet. Run `flutter analyze` and `flutter test` first. Notifications need a real desktop to check.
+The tests have not been run yet. Run `flutter analyze` and `flutter test` first.
 
 ## Screens
 ![focus-1-timer](docs/focus-1-timer.jpg)
