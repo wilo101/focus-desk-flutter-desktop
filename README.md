@@ -1,5 +1,7 @@
 # Focus Desk: Flutter desktop focus timer with backend sync
 
+[![CI](https://github.com/wilo101/focus-desk-flutter-desktop/actions/workflows/ci.yml/badge.svg)](https://github.com/wilo101/focus-desk-flutter-desktop/actions/workflows/ci.yml)
+
 A desktop app (Windows, macOS, Linux) built with **Flutter** and **Dart**. It has a focus timer with a custom-painted ring, a task queue with tags and drag-to-reorder, a break cycle, daily goals, a stats screen with streaks, and a settings screen. Finished sessions are saved on the device first and synced to the **Relay** Dart backend (separate repo) when it is reachable, so the app works offline.
 
 ## Features
@@ -31,7 +33,7 @@ flutter test
 ```
 
 ## Honest status
-The tests have not been run yet. Run `flutter analyze` and `flutter test` first.
+CI runs `flutter analyze` and `flutter test` on every push and pull request, and both pass on the main branch. The desktop builds themselves are not packaged or tested on Windows, macOS or Linux machines yet.
 
 ## Screens
 ![focus-1-timer](docs/focus-1-timer.jpg)
