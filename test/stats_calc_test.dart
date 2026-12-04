@@ -63,7 +63,7 @@ void main() {
     final c = StatsCalc([sess(d(2), minutes: 30), sess(d(0), minutes: 20), sess(d(7), minutes: 60), sess(d(9), minutes: 15)], now: now);
     final w = c.weekComparison;
     expect(w.thisWeek, 50);
-    expect(w.lastWeek, 60);
+    expect(w.lastWeek, 75); // Mon 16 (15) and Wed 18 (60) both fall inside last week's Monday-to-Wednesday span
   });
 
   test('best weekday', () {
